@@ -36,7 +36,6 @@ func StartK3S(ctx context.Context, serviceCIDR, k3sToken string) error {
 	// add service cidr and k3s token
 	command.Args = append(
 		command.Args,
-		"--service-cidr", serviceCIDR,
 		"--token", strings.TrimSpace(k3sToken),
 	)
 	args := append(command.Command, command.Args...)
